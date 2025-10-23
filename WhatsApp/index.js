@@ -504,8 +504,8 @@ async function connectToWhatsApp() {
       }
     } else if (connection === "open") {
       if (getSessionStatus() !== "connected") {
-        lenwy.sendMessage('6283829814737' + "@s.whatsapp.net", {
-          text: `☘️ *Bot Lenwy Sukses Terhubung*\n🎁 *Author :* wa.me/6283829814737`
+        lenwy.sendMessage('6288225464285' + "@s.whatsapp.net", {
+          text: `☘️ *DTD BOT Sukses Terhubung*\n🎁 *Author :* wa.me/6288225464285`
         })
         saveSessionStatus("connected") // Simpan status biar nggak kirim berulang
       }
